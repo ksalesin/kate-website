@@ -1,12 +1,13 @@
 body {
-    /* --fgColor: #1a1a1a;
+    --fgColor: #1a1a1a;
     --bgColor: #fffffe;
-    --borderColor: #cccccc; */
+    --borderColor: #c6c1c9;
+    --accentColor: #630039;
 
-    --fgColor: #efefef;
+    /* --fgColor: #efefef;
     --bgColor: #1a181c;
-    --borderColor: #5e5e5e;
-    --accentColor: #a2e8ff;
+    --borderColor: #5d5861;
+    --accentColor: #a2e8ff; */
 }
 
 body {
