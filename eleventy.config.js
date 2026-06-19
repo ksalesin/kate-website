@@ -8,4 +8,5 @@ export default function (eleventyConfig) {
 
 export const config = {
 	pathPrefix: "/~ksalesin/",
+    markdownTemplateEngine: "njk"
 }

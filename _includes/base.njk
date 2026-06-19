@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="https://use.typekit.net/ilc5bki.css">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <!-- <div class="big-container">
+        <ul>
+            Kate Salesin | Lecturer | Project Manager | Research | Digital Design | Tactile Design
+        </ul>
+    </div> -->
+    <div class="big-container">
+        <div class="container left">
+            {%- block sidebar -%}{%- endblock -%}
+        </div>
+        <div class="container center">
+            {%- block content -%}{%- endblock -%}
+            <p class="footer">(c) Kate Salesin 2026. Layout based on a cargo.site template.</p>
+        </div>
+        <div class="container right">
+            <div class="nav-category">
+                <h2></h2>
+                <img src="/images/kate-sm.jpg"/>
+            </div>
+            <div class="nav-category">
+                <h2>Kate<br>Salesin</h2>
+                <ul>
+                    <li>Lecturer in Computer Science</li>
+                    <li>Project Manager for Digital Arts</li>
+                    <li>Dartmouth College</li>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">CV</a></li>
+                    <li><a href="#">Email</a></li>
+                </ul>
+            </div>
+            <div class="nav-category">
+                <h2>Education</h2>
+                <ul>
+                    <li>Ph.D., Dartmouth College (2025)<br><em>Advised by Prof. Wojciech Jarosz</em></li>
+                    <li>B.A., Cornell University (2016)</li>
+                </ul>
+            </div>
+            <div class="nav-category">
+                <h2>Research</h2>
+                <ul>
+                    <li><a href="#">Combining point and line samples for direct illumination</a></li>
+                    <li><a href="#">DIY hyperspectral imaging via polarization-induced spectral filters</a></li>
+                    <li><a href="#">Unifying radiative transfer models in computer graphics and remote sensing, Part I: A survey</a></li>
+                    <li><a href="#">Unifying radiative transfer models in computer graphics and remote sensing, Part II: A differentiable, polarimetric forward model and validation</a></li>
+                </ul>
+            </div>
+            <div class="nav-category">
+                <h2>Digital<br>Design</h2>
+                <ul>
+                    <li><a href="#">Entangled Ecologies<br><em>Web & Graphic Design</em></a></li>
+                    <li><a href="#">Digital Arts at Dartmouth<br><em>Web & Graphic Design</em></a></li>
+                    <li><a href="#">Knitquations Vol. 1: Water<br><em>Graphic & Editorial Design</em></a></li>
+                    <li><a href="#">Photonic Sentry<br><em>Web & Graphic Design</em></a></li>
+                    <li><a href="#">Cornell University Athletic Communications<br><em>Graphic & Editorial Design</em></a></li>
+                </ul>
+            </div>
+            <div class="nav-category">
+                <h2>Tactile<br>Design</h2>
+                <ul>
+                    <li><a href="#">Entangled Ecologies: Chrysanthemum Dress</a></li>
+                    <li><a href="#">Entangled Ecologies: Metamorphia</a></li>
+                    <li><a href="#">Quilts</a></li>
+                    <li><a href="#">Sewing</a></li>
+                    <li><a href="#">Knitting</a></li>
+                    <li><a href="#">Woodworking</a></li>
+                    <li><a href="#">Sketchbook</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

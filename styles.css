@@ -1,9 +1,122 @@
 body {
-    --fgColor: #ff0000;
-    --bgColor: #ffffff;
+    --fgColor: #1a1a1a;
+    --bgColor: #fffffe;
+    --accentColor: #fd6003;
+    --borderColor: #cccccc;
 }
 
 body {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
     margin: 0;
+    background-color: var(--bgColor);
     color: var(--fgColor);
+
+    font-family: "chivo-mono", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 0.75rem;
+}
+
+h1, h2, h3 {
+    font-weight: 300;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.big-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.container {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 24px);
+    margin: 12px 0;
+    padding: 0 12px;
+    overflow-y: auto;
+    scrollbar-width: none; /* Hide scrollbar for Firefox */
+    -ms-overflow-style: none; /* Hide scrollbar for IE and Legacy Edge */
+}
+
+/* Hide scrollbar for Chrome, Safari, Opera, and modern Edge */
+.container::-webkit-scrollbar {
+  display: none;
+}
+
+.left {
+    width: 25%;
+}
+
+.center {
+    width: 44.9%;
+    border-left: 1px solid var(--borderColor);
+    border-right: 1px solid var(--borderColor);
+}
+
+.right {
+    width: 30%;
+}
+
+.right > *:not(:first-child):not(:last-child) {
+  border-bottom: 1px solid var(--borderColor);
+}
+
+.nav-category {
+    display: flex;
+    flex-direction: row;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.nav-category > *:first-child {
+  flex: 0 0 110px; /* Forces exactly 200px width */
+}
+
+.nav-category h2 {
+    margin: 0;
+}
+
+.nav-category ul {
+    list-style-type: none;
+    margin: 0;
+    padding-left: 0;
+}
+
+.nav-category ul li {
+    padding-top: 0;
+    padding-bottom: 8px;
+}
+
+.nav-category ul li a {
+    position: relative;
+    left: 0;
+    text-decoration: none;
+    color: var(--fgColor);
+    /* font-weight: 500; */
+    transition: 0.2s;
+}
+
+.nav-category ul li a::before {
+  content: "> ";
+  position: relative;
+  bottom: 1px;
+}
+
+.nav-category ul li a:hover {
+    left: 4px;
+}
+
+.nav-category img {
+    width: calc(100% - 150px);
+    height: auto;
+    margin-top: -20px;
+}
+
+.footer {
+    color: var(--borderColor);
 }
