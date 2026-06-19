@@ -1,0 +1,9 @@
+body {
+    --fgColor: #ff0000;
+    --bgColor: #ffffff;
+}
+
+body {
+    margin: 0;
+    color: var(--fgColor);
+}
