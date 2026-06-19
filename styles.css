@@ -2,7 +2,7 @@ body {
     --fgColor: #1a1a1a;
     --bgColor: #fffffe;
     --borderColor: #c6c1c9;
-    --accentColor: #630039;
+    --accentColor: #ff3800; /* #630039 */
 
     /* --fgColor: #efefef;
     --bgColor: #1a181c;
@@ -51,10 +51,10 @@ a {
 }
 
 .container {
+    position: relative;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    position: relative;
     height: calc(100vh - 24px);
     margin: 12px 0;
     padding: 0 12px;
@@ -132,7 +132,7 @@ a {
 }
 
 .nav-category img {
-    width: calc(100% - 150px);
+    width: calc(100% - 150px) !important;
     height: auto;
     margin-top: -20px;
     margin-bottom: -8px;
@@ -150,9 +150,48 @@ a {
     transform: translate(0, -50%);
 }
 
+.container img {
+    width: 100%;
+    height: auto;
+}
+
+.container img.width-70 {
+    width: 70%;
+    height: auto;
+    margin: auto;
+}
+
+.link-list {
+    list-style-type: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.link-list li {
+    padding-top: 0;
+    padding-bottom: 8px;
+}
+
+.link-list li a {
+    position: relative;
+    left: 0;
+    text-decoration: none;
+    font-weight: 300;
+    color: var(--fgColor);
+    transition: 0.2s;
+}
+
+.link-list li a::before {
+  content: "> ";
+  position: relative;
+  bottom: 1px;
+}
+
+.link-list li a:hover {
+    left: 4px;
+}
+
 .footer {
-    position: absolute;
-    bottom: 0;
-    margin: 0;
+    margin-top: auto;
     color: var(--borderColor);
 }
