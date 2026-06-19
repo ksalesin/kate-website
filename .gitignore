@@ -12,3 +12,7 @@ _site
 
 # VS Code cache
 .vscode
+
+# Transfer large files manually using scp
+*.mp4
+*.gif
