@@ -193,5 +193,6 @@ a {
 
 .footer {
     margin-top: auto;
+    margin-bottom: 0;
     color: var(--borderColor);
 }
