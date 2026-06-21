@@ -1,0 +1,4 @@
+{
+    "title": "Kate Salesin | Teaching",
+    "permalink": "{{ page.filePathStem }}.html"
+}
