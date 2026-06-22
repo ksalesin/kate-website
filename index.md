@@ -8,15 +8,18 @@ permalink: /
 
 ## About Me
 
-I am a Ph.D. student at Dartmouth College and Future Investigator in NASA Space and Earth Science doing research in physically based rendering, advised by Wojciech Jarosz. Prior to my Ph.D., I received my B.A. in Computer Science with a minor in Marine Biology from Cornell University. My current research is on the fusion of physically based rendering in computer graphics with radiative transfer problems in other scientific fields such as oceanography, atmospheric science, and astronomy. I find projects that encourage going outside and exploring the real world particularly exciting. I also serve on the Executive Committee of WiGRAPH.
+I am a Lecturer in Computer Science and Project Manager for Digital Arts at Dartmouth College. In my teaching role, I look for and develop creative, engaging, and effective teaching tools for computer science. I am also interested in exploring intersections of computer science with artistic expression – for example, I co-organized the <a href="#" target="_blank">Entangled Ecologies Fashion x Tech Runway Show</a> that premiered on June 2, 2026 at the HOP. This runway show explored how bodies, technologies, and environments weave together into living systems of expression.
 
-Outside of the lab, I enjoy sailing, volleyball, skiing, knitting and designing knitwear, sewing, woodworking, and statskeeping for Dartmouth volleyball and hockey.
+During my Ph.D., also completed at Dartmouth, I explored applications of physically based rendering with polarization for computer graphics, computational photography, and remote sensing, for which I was awarded a Future Investigator in NASA Space and Earth Science grant. I also served on the Executive Committee of WiGRAPH for several years.
+<!-- As a Future Investigator in NASA Space and Earth Science, I extended the differentiable renderer Mitsuba 3 to perform extremely realistic, polarized light transport simulations of simple atmosphere-ocean systems for remote sensing. This research brought together two communities that had been working on related problems in parallel for decades.  -->
+
+Outside of the lab, I enjoy <a href="#">knitting</a>, sewing <a href="#">clothes</a> and <a href="#">quilts</a>, <a href="/teaching/Sailing.html">sailing</a>, volleyball, hiking, and other artistic pursuits.
 {% endblock %}
 
 {% block content %}
 <div class="center-middle">
 <video autoplay muted playsinline loop>
-  <source src="/images/waterfall_16x9_short.mp4" type="video/mp4" />
+  <source src="/files/large/waterfall_16x9_short.mp4" type="video/mp4" />
   Your browser does not support the video tag.
 </video>
 

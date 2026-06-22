@@ -5,6 +5,7 @@ export default function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("images");
     eleventyConfig.addPassthroughCopy("files");
     eleventyConfig.addPassthroughCopy("styles.css");
+    eleventyConfig.setOutputDirectory("/Users/kate/kate-website-static");
 };
 
 export const config = {
