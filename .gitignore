@@ -14,5 +14,6 @@ _site
 .vscode
 
 # Transfer large files manually using scp
+/files/large
 *.mp4
 *.gif
