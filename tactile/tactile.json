@@ -1,0 +1,4 @@
+{
+    "title": "Kate Salesin | Tactile Design",
+    "permalink": "{{ page.filePathStem }}.html"
+}

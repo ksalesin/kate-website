@@ -1,0 +1,4 @@
+{
+    "title": "Kate Salesin | Digital Design",
+    "permalink": "{{ page.filePathStem }}.html"
+}
