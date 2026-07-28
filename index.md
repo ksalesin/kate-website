@@ -23,7 +23,7 @@ Outside of the lab, I enjoy <a href="#">knitting</a>, sewing <a href="#">clothes
   Your browser does not support the video tag.
 </video>
 
-Motion graphic for *Entangled Ecologies* Fashion x Tech Runway show. Made in TouchDesigner. <a href="#">Read More</a>
+Motion graphics for *Entangled Ecologies* Fashion x Tech Runway show. Made in TouchDesigner. <a href="#">Read More</a>
 </div>
 {% endblock %}
 

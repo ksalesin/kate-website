@@ -150,6 +150,17 @@ a {
     transform: translate(0, -50%);
 }
 
+.embed-container {
+    width: 100%;
+}
+
+.embed-container iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9; /* Ensures the video maintains standard wide dimensions */
+  border: none;
+}
+
 .container img {
     width: 100%;
     height: auto;
