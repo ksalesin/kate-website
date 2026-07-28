@@ -1,5 +1,5 @@
 body {
-    --fgColor: #1a1a1a;
+    --fgColor: #524842;
     --bgColor: #fffffe;
     --borderColor: #c6c1c9;
     --accentColor: #ff3800; /* #630039 */
@@ -26,7 +26,7 @@ body {
 }
 
 h1, h2, h3 {
-    font-weight: 300;
+    font-weight: 400;
     font-size: 0.7rem;
     text-transform: uppercase;
     letter-spacing: 2px;
