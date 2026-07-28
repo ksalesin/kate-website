@@ -39,6 +39,26 @@ Website for *Entangled Ecologies* Fashion x Tech Runway show featuring kaleidosc
 Motion graphics for *Entangled Ecologies* Fashion x Tech Runway show. Made in TouchDesigner. 
 
 <div class="spacer"></div>
+<img src="/images/digital/entangled/fashion-show-poster-merch-2.jpg"/>
+
+*Marketing Poster (Fall 2025/Spring 2026)*. We wanted to do an eco-tech collage to reflect the show’s vision of “…exploring how bodies, technologies, and environments weave together into living systems of expression.” All flower and greenery photos are my own.
+
+<div class="spacer"></div>
+<img src="/images/digital/entangled/weaving-poster-zoomin-light-final.jpg"/>
+
+*Marketing Poster (Spring 2026)*. For the spring posters, I wanted to incorporate more fashion and fabric since that wasn’t as prominent in the fall posters. I was inspired by woven photographs and the mysterious vibe of the promo videos one of our students had been creating.
+
+<div class="spacer"></div>
+<img src="/images/digital/entangled/weaving-poster-zoomin-dark-final.jpg"/>
+
+*Marketing Poster (Spring 2026)*. Dark version of above.
+
+<div class="spacer"></div>
+<img src="/images/digital/entangled/call_for_proposals_final.jpg"/>
+
+*Call for Proposals (Fall 2025)*.
+
+<div class="spacer"></div>
 <div class="embed-container">
 <iframe src="https://www.youtube.com/embed/FgK02xkiPD4?si=JxgeVgwZI30rvQNN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
