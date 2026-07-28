@@ -13,7 +13,7 @@ I am a Lecturer in Computer Science and Project Manager for Digital Arts at Dart
 During my Ph.D., also completed at Dartmouth, I explored applications of physically based rendering with polarization for computer graphics, computational photography, and remote sensing, for which I was awarded a Future Investigator in NASA Space and Earth Science grant. I also served on the Executive Committee of WiGRAPH for several years.
 <!-- As a Future Investigator in NASA Space and Earth Science, I extended the differentiable renderer Mitsuba 3 to perform extremely realistic, polarized light transport simulations of simple atmosphere-ocean systems for remote sensing. This research brought together two communities that had been working on related problems in parallel for decades.  -->
 
-Outside of the lab, I enjoy <a href="#">knitting</a>, sewing <a href="#">clothes</a> and <a href="#">quilts</a>, <a href="/teaching/Sailing.html">sailing</a>, volleyball, hiking, and other artistic pursuits.
+Outside of the lab, I enjoy <a href="/tactile/knitting.html">knitting</a>, sewing <a href="/tactile/sewing.html">clothes</a> and <a href="/tactile/quilts.html">quilts</a>, <a href="/teaching/sailing.html">sailing</a>, volleyball, hiking, and other artistic pursuits.
 {% endblock %}
 
 {% block content %}
@@ -23,7 +23,7 @@ Outside of the lab, I enjoy <a href="#">knitting</a>, sewing <a href="#">clothes
   Your browser does not support the video tag.
 </video>
 
-Motion graphics for *Entangled Ecologies* Fashion x Tech Runway show. Made in TouchDesigner. <a href="#">Read More</a>
+Motion graphics for *Entangled Ecologies* Fashion x Tech Runway show. Made in TouchDesigner. <a href="/digital/entangled_ecologies.html">Read More</a>
 </div>
 {% endblock %}
 
